@@ -1,0 +1,17 @@
+1. Convert the mp4 into a bunch of frames as reference [X]
+
+2. Make the lattice deform evenly to each of the pictures [X]
+    - Implement the lattice deformation program [X]
+        - INFO: I will be using a circle for the lattice, because thats what it matches best i think
+
+    - Finish a model that checks for the best match the borders of the gleeber ball [X]
+        - TODO?: Add more text here
+    
+    - Move the pixels of the picture so it matches with the gif [X]
+        - INFO: The hand serves as a boundary to enable 3d shits and giggles
+
+3. Extract the discord pictures (or gifs) for the same exact puporse []
+
+4. Make a bot that does the entire thing for me! []
+
+5. Profit [] 
