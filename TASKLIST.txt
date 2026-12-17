@@ -8,10 +8,10 @@
         - TODO?: Add more text here
     
     - Move the pixels of the picture so it matches with the gif [X]
-        - INFO: The hand serves as a boundary to enable 3d shits and giggles
+        - INFO: The hand serves as a boundary to enable deformationing shits and giggles
 
-3. Extract the discord pictures (or gifs) for the same exact puporse []
+3. Extract the discord pictures (or gifs) for the same exact puporse [X]
 
-4. Make a bot that does the entire thing for me! []
+4. Make a bot that does the entire thing for me! [X]
 
-5. Profit [] 
+5. Profit [X] 
