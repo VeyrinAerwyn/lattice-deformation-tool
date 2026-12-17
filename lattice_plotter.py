@@ -2,7 +2,7 @@ import cv2
 import numpy as np
 
 # CONSTANTS #
-DEBUG = True
+DEBUG = False
 
 def plot_lattice_points_by_image(image):
     hsv = cv2.cvtColor(image, cv2.COLOR_BGR2HSV)
